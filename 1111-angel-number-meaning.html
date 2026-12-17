@@ -12,111 +12,106 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"><style>
 *{box-sizing:border-box}
-:root{--bg:#070a14;--cream:#f3ead9;--muted:#c9c2d4;--red:#c62f3b;--red2:#ff5560;--gold:#d9a84e;--gold2:#e8c877;--card:rgba(18,22,42,.78);--line:rgba(217,168,78,.30);--serif:'Cinzel',Georgia,serif;--fell:'Cormorant Garamond',Georgia,serif;--script:'Dancing Script',cursive;--sans:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif}
+:root{--bg:#ffffff;--ink:#23202b;--muted:#5f5a6e;--gold:#c9973f;--gold2:#a97a24;--rose:#e56b8c;--lav:#8b7fd4;--card:#ffffff;--line:#efe6f2;--serif:'Cinzel',Georgia,serif;--fell:'Cormorant Garamond',Georgia,serif;--sans:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
 html{scroll-behavior:smooth}
-body{margin:0;font-family:var(--sans);color:var(--cream);background:radial-gradient(1200px 700px at 82% -10%,#1b2347 0%,transparent 55%),linear-gradient(180deg,#05070f 0%,#0a0e1e 45%,#140a16 100%);min-height:100vh;line-height:1.75;font-size:17px;overflow-x:hidden;padding:0 16px}
-::selection{background:var(--red);color:#fff}
-a{color:var(--gold2);text-decoration:none;transition:color .25s}a:hover{color:#ffd98a}
-/* --- spooky fixed sky --- */
+body{margin:0;font-family:var(--sans);color:var(--ink);background:radial-gradient(1000px 560px at 85% -8%,#fdeef4 0%,transparent 55%),radial-gradient(900px 520px at -10% 22%,#ece9fb 0%,transparent 52%),linear-gradient(180deg,#ffffff 0%,#fdf8f2 55%,#f7f3fb 100%);min-height:100vh;line-height:1.75;font-size:17px;overflow-x:hidden;padding:0 16px}
+::selection{background:#f6d9e4;color:var(--ink)}
+a{color:var(--gold2);text-decoration:none;font-weight:600;transition:color .25s}a:hover{color:var(--rose)}
 .sky{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
-.star{position:absolute;width:2px;height:2px;border-radius:50%;background:#fff;opacity:.7;animation:tw 3.4s ease-in-out infinite}
-@keyframes tw{0%,100%{opacity:.15}50%{opacity:.95}}
-.moon{position:absolute;top:5%;right:7%;width:104px;height:104px;border-radius:50%;background:radial-gradient(circle at 38% 35%,#fffbe9,#e9dfc2 55%,#cbbd97);box-shadow:0 0 60px 18px rgba(240,225,180,.35),0 0 140px 60px rgba(240,225,180,.14);animation:moonPulse 7s ease-in-out infinite}
-.moon:after{content:"";position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 65% 60%,rgba(120,105,70,.35) 0 12%,transparent 13%),radial-gradient(circle at 30% 70%,rgba(120,105,70,.3) 0 9%,transparent 10%)}
-@keyframes moonPulse{0%,100%{box-shadow:0 0 55px 16px rgba(240,225,180,.32),0 0 130px 55px rgba(240,225,180,.12)}50%{box-shadow:0 0 78px 25px rgba(240,225,180,.46),0 0 175px 78px rgba(240,225,180,.19)}}
-.bat{position:absolute;font-size:22px;color:#05070d;filter:drop-shadow(0 0 3px rgba(0,0,0,.85));animation:batfly linear infinite;opacity:.92}
-.bat span{display:inline-block;animation:flap .45s ease-in-out infinite alternate}
-@keyframes flap{from{transform:scaleY(.55)}to{transform:scaleY(1.15)}}
-@keyframes batfly{from{transform:translate(-8vw,0)}to{transform:translate(112vw,-9vh)}}
-.fog{position:absolute;left:-30%;width:160%;height:180px;border-radius:50%;background:radial-gradient(ellipse,rgba(190,198,220,.20),transparent 65%);filter:blur(18px);animation:fogMove 26s ease-in-out infinite alternate}
+.star{position:absolute;width:3px;height:3px;border-radius:50%;background:var(--gold);opacity:.55;animation:tw 3.6s ease-in-out infinite}
+@keyframes tw{0%,100%{opacity:.12;transform:scale(.7)}50%{opacity:.85;transform:scale(1.25)}}
+.moon{position:absolute;top:5%;right:7%;width:96px;height:96px;border-radius:50%;background:radial-gradient(circle at 38% 35%,#fffdf4,#f7ecc9 58%,#ecd9a8);box-shadow:0 0 55px 16px rgba(247,220,150,.5),0 0 130px 55px rgba(247,220,150,.22);animation:moonPulse 7s ease-in-out infinite}
+@keyframes moonPulse{0%,100%{box-shadow:0 0 48px 14px rgba(247,220,150,.45),0 0 120px 50px rgba(247,220,150,.2)}50%{box-shadow:0 0 70px 22px rgba(247,220,150,.6),0 0 165px 70px rgba(247,220,150,.28)}}
+.bat{position:absolute;font-size:20px;color:#7a6fa8;opacity:.75;animation:batfly linear infinite}
+.bat span{display:inline-block;animation:flap .5s ease-in-out infinite alternate}
+@keyframes flap{from{transform:scaleY(.6)}to{transform:scaleY(1.1)}}
+@keyframes batfly{from{transform:translate(-8vw,0)}to{transform:translate(112vw,-8vh)}}
+.fog{position:absolute;left:-30%;width:160%;height:170px;border-radius:50%;background:radial-gradient(ellipse,rgba(255,255,255,.85),transparent 65%);filter:blur(16px);animation:fogMove 28s ease-in-out infinite alternate}
 @keyframes fogMove{from{transform:translateX(-4%)}to{transform:translateX(5%)}}
-.flash{position:absolute;inset:0;background:#dfe8ff;opacity:0;animation:lightning 15s linear infinite}
-@keyframes lightning{0%,92%,94.5%,100%{opacity:0}93%{opacity:.10}94%{opacity:.04}95%{opacity:.07}}
-.silhouette{position:absolute;left:0;right:0;bottom:0;width:100%;height:32vh;opacity:.96}
-header{max-width:1120px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;padding:22px 10px 16px;position:relative;z-index:5}
-.logo{font-family:var(--serif);font-weight:700;letter-spacing:2px;font-size:20px;color:var(--cream)}
-.logo span{color:var(--red2)}
-nav a{color:var(--muted);margin-left:20px;font-size:13px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase}
-nav a:hover{color:var(--cream)}
-main.wrap{position:relative;z-index:2;max-width:1060px;margin:0 auto 34px;background:rgba(13,16,34,.84);color:#e9e2d2;border:1px solid var(--line);border-radius:30px;box-shadow:0 24px 60px rgba(0,0,0,.65);padding:48px 44px 34px;backdrop-filter:blur(8px)}
+.flash{display:none}
+.silhouette{position:absolute;left:0;right:0;bottom:0;width:100%;height:30vh;opacity:.8}
+header{max-width:1120px;margin:14px auto 0;display:flex;justify-content:space-between;align-items:center;padding:14px 22px;position:relative;z-index:5;background:rgba(255,255,255,.78);backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:999px;box-shadow:0 10px 34px rgba(139,127,212,.14)}
+.logo{font-family:var(--serif);font-weight:700;letter-spacing:2px;font-size:19px;color:var(--ink)}
+.logo span{color:var(--rose)}
+nav a{color:var(--muted);margin-left:20px;font-size:13px;font-weight:600;letter-spacing:1.4px;text-transform:uppercase}
+nav a:hover{color:var(--ink)}
+main.wrap{position:relative;z-index:2;max-width:1060px;margin:26px auto 34px;background:rgba(255,255,255,.92);color:var(--ink);border:1px solid var(--line);border-radius:36px;box-shadow:0 24px 60px rgba(139,127,212,.16);padding:48px 44px 34px;backdrop-filter:blur(8px)}
 main.wrap>*{max-width:820px;margin-left:auto;margin-right:auto}
 main.wrap>.scene,main.wrap>.grid,main.wrap>.related{max-width:none}
-main.wrap p{color:#ddd6c8}
-section.hero{position:relative;z-index:2;max-width:1120px;margin:0 auto;text-align:center;padding:34px 20px 0}
-.hero .kicker,.kicker{letter-spacing:5px;text-transform:uppercase;font-size:12px;font-weight:700;color:var(--gold);text-align:center}
-.hero .stars{color:var(--gold2);letter-spacing:10px;font-size:14px}
-.hero h1{font-family:var(--serif);font-weight:700;font-size:clamp(34px,6vw,60px);line-height:1.14;margin:14px auto 12px;max-width:840px;color:#fff;text-shadow:0 0 36px rgba(198,47,59,.4)}
+main.wrap p{color:#3d394b}
+section.hero{position:relative;z-index:2;max-width:1120px;margin:0 auto;text-align:center;padding:40px 20px 0}
+.hero .kicker,.kicker{letter-spacing:5px;text-transform:uppercase;font-size:12px;font-weight:700;color:var(--gold2);text-align:center}
+.hero h1{font-family:var(--serif);font-weight:700;font-size:clamp(34px,6vw,60px);line-height:1.14;margin:14px auto 12px;max-width:840px;color:var(--ink)}
 .hero p{max-width:640px;margin:0 auto;color:var(--muted);font-size:17px;line-height:1.65}
 .ringwrap{position:relative;width:270px;height:270px;margin:32px auto 8px}
-.ring{position:absolute;inset:0;border:1px solid var(--line);border-radius:50%;box-shadow:0 0 46px rgba(198,47,59,.28),inset 0 0 46px rgba(198,47,59,.20);animation:spin 46s linear infinite}
-.ring::before{content:"";position:absolute;inset:26px;border:1px dashed rgba(217,168,78,.38);border-radius:50%}
-.ring b{position:absolute;top:50%;left:50%;font-family:var(--serif);font-weight:700;font-size:17px;color:var(--gold);text-shadow:0 0 13px rgba(217,168,78,.85)}
-.core{position:absolute;inset:76px;border-radius:50%;background:radial-gradient(circle at 38% 32%,#2a2140,#0b0e1d 72%);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;font-size:40px;color:var(--cream);box-shadow:0 0 42px rgba(198,47,59,.48);animation:corePulse 5s ease-in-out infinite}
+.ring{position:absolute;inset:0;border:1.5px solid #ecd9a8;border-radius:50%;box-shadow:0 0 44px rgba(247,220,150,.65),inset 0 0 44px rgba(253,238,244,.9);animation:spin 46s linear infinite;background:rgba(255,255,255,.35)}
+.ring::before{content:"";position:absolute;inset:26px;border:1.5px dashed #e3d7f5;border-radius:50%}
+.ring b{position:absolute;top:50%;left:50%;font-family:var(--serif);font-weight:700;font-size:17px;color:var(--gold2)}
+.core{position:absolute;inset:76px;border-radius:50%;background:radial-gradient(circle at 36% 30%,#ffffff,#fdf3d9 62%,#f6e3ec);border:1px solid #ecd9a8;display:flex;align-items:center;justify-content:center;font-size:40px;color:var(--gold2);box-shadow:0 16px 40px rgba(201,151,63,.28);animation:corePulse 5s ease-in-out infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
-@keyframes corePulse{0%,100%{box-shadow:0 0 32px rgba(198,47,59,.42)}50%{box-shadow:0 0 60px rgba(198,47,59,.68)}}
+@keyframes corePulse{0%,100%{box-shadow:0 14px 34px rgba(201,151,63,.24)}50%{box-shadow:0 20px 52px rgba(201,151,63,.4)}}
 .search{margin:26px auto 8px;display:flex;justify-content:center;gap:10px;flex-wrap:wrap;position:relative;z-index:5}
-.search input{font-size:20px;padding:15px 22px;border-radius:999px;border:1px solid rgba(255,85,96,.5);background:rgba(10,13,28,.82);backdrop-filter:blur(8px);color:#fff;width:270px;text-align:center;outline:none;font-family:var(--sans)}
-.search input::placeholder{color:#9d97ad}
-.search input:focus{box-shadow:0 0 0 3px rgba(198,47,59,.35),0 0 30px rgba(198,47,59,.5)}
-.search button{font-family:var(--serif);font-weight:700;letter-spacing:1px;font-size:16px;padding:15px 30px;border-radius:999px;border:0;background:linear-gradient(135deg,#e04450,#8f1d28);color:#fff;cursor:pointer;box-shadow:0 9px 28px rgba(198,47,59,.5);transition:transform .2s,box-shadow .2s}
-.search button:hover{transform:translateY(-2px);box-shadow:0 13px 36px rgba(198,47,59,.65)}
-.search.small input{font-size:17px;padding:12px 20px;width:210px}.search.small button{font-size:14px;padding:12px 26px}
-#msg{min-height:26px;color:#ffb3b8;font-size:15px;margin-top:8px;position:relative;z-index:5;text-align:center;font-weight:600}
-.scene{display:block;width:calc(100% + 88px);margin:26px -44px 0;height:auto;border-radius:0 0 22px 22px}
-section.hero .scene{width:100%;margin:8px auto 0;border-radius:22px;border:1px solid var(--line)}
-.toolbox{background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:20px;padding:24px;text-align:center;margin:28px auto}
-.toolbox p{margin:0 0 6px;color:var(--muted);font-family:var(--fell);font-style:italic;font-size:19px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(215px,1fr));gap:16px;margin:26px 0 40px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px 14px 0;text-align:center;position:relative;overflow:hidden;transition:transform .3s,box-shadow .3s,border-color .3s;display:block;color:var(--cream);backdrop-filter:blur(8px)}
-.card::after{content:"";position:absolute;top:0;left:-85%;width:58%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,85,96,.20),transparent);transform:skewX(-18deg);transition:left .65s;pointer-events:none}
-.card:hover{transform:translateY(-5px);border-color:rgba(255,85,96,.62);box-shadow:0 17px 40px rgba(0,0,0,.6),0 0 28px rgba(198,47,59,.34)}
+.search input{font-size:20px;padding:16px 24px;border-radius:999px;border:1.5px solid #eee0ef;background:#fff;color:var(--ink);width:270px;text-align:center;outline:none;font-family:var(--sans);box-shadow:0 12px 32px rgba(139,127,212,.16)}
+.search input::placeholder{color:#a49db5}
+.search input:focus{border-color:var(--gold);box-shadow:0 0 0 4px rgba(247,220,150,.45),0 14px 36px rgba(201,151,63,.22)}
+.search button{font-weight:700;letter-spacing:.4px;font-size:16px;padding:16px 32px;border-radius:999px;border:0;background:linear-gradient(135deg,#e8b45a,#d18a2e);color:#fff;cursor:pointer;box-shadow:0 12px 30px rgba(209,138,46,.38);transition:transform .2s,box-shadow .2s;font-family:var(--sans)}
+.search button:hover{transform:translateY(-2px);box-shadow:0 16px 38px rgba(209,138,46,.48)}
+.search.small input{font-size:17px;padding:13px 20px;width:210px}.search.small button{font-size:14px;padding:13px 26px}
+#msg{min-height:26px;color:#c24d71;font-size:15px;margin-top:8px;position:relative;z-index:5;text-align:center;font-weight:600}
+.scene{display:block;width:calc(100% + 88px);margin:26px -44px 0;height:auto;border-radius:0 0 28px 28px}
+section.hero .scene{width:100%;margin:14px auto 0;border-radius:32px;border:1px solid var(--line);box-shadow:0 22px 50px rgba(139,127,212,.18)}
+.toolbox{background:linear-gradient(135deg,#fffaf0,#fdf2f6);border:1px solid var(--line);border-radius:28px;padding:26px;text-align:center;margin:28px auto;box-shadow:0 12px 30px rgba(139,127,212,.1)}
+.toolbox p{margin:0 0 6px;color:var(--muted);font-family:var(--fell);font-style:italic;font-size:20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(215px,1fr));gap:18px;margin:26px 0 40px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:30px;padding:26px 14px 0;text-align:center;position:relative;overflow:hidden;transition:transform .3s,box-shadow .3s;display:block;color:var(--ink);box-shadow:0 10px 28px rgba(139,127,212,.12)}
+.card::after{content:"";position:absolute;top:0;left:-85%;width:58%;height:100%;background:linear-gradient(100deg,transparent,rgba(247,220,150,.35),transparent);transform:skewX(-18deg);transition:left .65s;pointer-events:none}
+.card:hover{transform:translateY(-6px);box-shadow:0 24px 48px rgba(139,127,212,.22)}
 .card:hover::after{left:135%}
-.card .lab{letter-spacing:3px;font-size:10.5px;font-weight:700;text-transform:uppercase;color:#9d97ad;margin:0}
-.card .n{font-family:var(--serif);font-weight:700;font-size:44px;line-height:1.12;color:var(--gold);text-shadow:0 0 18px rgba(217,168,78,.55)}
-.card .t{font-family:var(--fell);font-style:italic;font-size:21px;margin-bottom:14px;color:var(--muted);line-height:1.3}
-.card.hubcard .t{font-family:var(--sans);font-style:normal;font-size:14px}
+.card .lab{letter-spacing:3px;font-size:10.5px;font-weight:700;text-transform:uppercase;color:#a49db5;margin:0}
+.card .n{font-family:var(--serif);font-weight:700;font-size:44px;line-height:1.12}
+.card .t{font-family:var(--fell);font-style:italic;font-size:21px;margin-bottom:14px;line-height:1.3}
+.card.hubcard .t{font-family:var(--sans);font-style:normal;font-size:14px;color:var(--muted)}
 .card svg{display:block;width:calc(100% + 28px);margin:0 -14px}
-.card .pill{display:inline-block;position:relative;top:-22px;background:rgba(198,47,59,.18);border:1px solid rgba(255,85,96,.55);color:#ffd9dc;border-radius:999px;padding:7px 20px;font-size:12px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;box-shadow:0 8px 20px rgba(0,0,0,.45);backdrop-filter:blur(4px)}
+.card .pill{display:inline-block;position:relative;top:-22px;background:#fff;border:1px solid #f0dfba;color:var(--gold2);border-radius:999px;padding:8px 22px;font-size:12px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;box-shadow:0 10px 24px rgba(139,127,212,.2)}
 .daily{text-align:center;margin:10px auto 40px}
-.daily p:first-child{letter-spacing:4px;text-transform:uppercase;font-size:12px;font-weight:700;color:var(--gold);margin:0}
-.daily .n{width:186px;height:186px;margin:18px auto 14px;border-radius:50%;background:radial-gradient(circle at 32% 26%,rgba(255,255,255,.55),rgba(120,90,180,.38) 32%,#14102a 74%);border:1px solid rgba(217,168,78,.55);display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-weight:700;font-size:52px;color:#fff;text-shadow:0 0 22px rgba(255,85,96,.85);box-shadow:0 0 58px rgba(150,90,220,.42),inset 0 -18px 34px rgba(0,0,0,.62);animation:corePulse 6s ease-in-out infinite}
-.daily #dailyT{font-family:var(--fell);font-style:italic;font-size:32px;color:var(--gold2);margin:0}
-.daily a{font-weight:700}
+.daily p:first-child{letter-spacing:4px;text-transform:uppercase;font-size:12px;font-weight:700;color:var(--gold2);margin:0}
+.daily .n{width:186px;height:186px;margin:18px auto 14px;border-radius:50%;background:radial-gradient(circle at 32% 26%,#ffffff,#fdf3d9 45%,#f3e2f0 100%);border:1.5px solid #ecd9a8;display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-weight:700;font-size:52px;color:var(--gold2);box-shadow:0 22px 52px rgba(201,151,63,.3),inset 0 -16px 30px rgba(229,107,140,.14);animation:corePulse 6s ease-in-out infinite}
+.daily #dailyT{font-family:var(--fell);font-style:italic;font-size:32px;color:var(--ink);margin:0}
 .daily .scene{width:calc(100% + 88px);margin:18px -44px -34px}
 .numhero{text-align:center;padding-top:8px}
-.numhero .bignum{font-family:var(--serif);font-weight:700;font-size:clamp(76px,14vw,132px);text-align:center;color:var(--gold);text-shadow:0 0 46px rgba(198,47,59,.7);line-height:1}
+.numhero .bignum{font-family:var(--serif);font-weight:700;font-size:clamp(76px,14vw,132px);text-align:center;color:var(--gold2);line-height:1;text-shadow:0 10px 34px rgba(247,220,150,.8)}
 .numhero .scene{margin-top:20px}
-h1.page{font-family:var(--serif);font-weight:700;font-size:clamp(30px,5vw,45px);color:#fff;margin:16px 0 4px;line-height:1.16;text-align:center;text-shadow:0 0 28px rgba(198,47,59,.35)}
+h1.page{font-family:var(--serif);font-weight:700;font-size:clamp(30px,5vw,45px);color:var(--ink);margin:16px 0 4px;line-height:1.16;text-align:center}
 .theme{font-family:var(--fell);font-style:italic;font-size:29px;color:var(--gold2);margin:4px auto 20px;text-align:center;line-height:1.3}
-h2{font-family:var(--serif);font-weight:700;color:#fff;margin-top:38px;font-size:26px;line-height:1.28}
-h2::before{content:"✦ ";color:var(--red2);font-size:.72em;vertical-align:.18em;text-shadow:0 0 10px rgba(255,85,96,.8)}
-.crumb{font-size:13px;color:#9d97ad;letter-spacing:.04em;text-align:center}
-.answer{font-size:18.5px;border-left:3px solid var(--red);background:rgba(255,255,255,.035);border-radius:0 16px 16px 0;padding:8px 20px;margin:22px auto}
-.heroimg{width:100%;height:auto;border-radius:20px;border:1px solid var(--line);margin:20px auto;display:block;box-shadow:0 18px 42px rgba(0,0,0,.6)}
-.affirm{background:rgba(198,47,59,.07);border:1px dashed var(--line);border-radius:20px;padding:26px 24px;text-align:center;font-family:var(--fell);font-style:italic;font-size:24px;color:var(--gold2);margin:34px auto;line-height:1.5}
-.affirm small{font-family:var(--sans);font-style:normal;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#9d97ad}
+h2{font-family:var(--serif);font-weight:700;color:var(--ink);margin-top:40px;font-size:26px;line-height:1.28}
+h2::before{content:"✦ ";color:var(--gold);font-size:.72em;vertical-align:.18em}
+.crumb{font-size:13px;color:#a49db5;letter-spacing:.04em;text-align:center}
+.answer{font-size:18.5px;border-left:4px solid var(--gold);background:#fffaf0;border-radius:0 22px 22px 0;padding:10px 22px;margin:22px auto}
+.heroimg{width:100%;overflow:hidden;line-height:0}.heroimg svg{width:100%;height:auto;display:block}.heroimg{border-radius:30px;border:1px solid var(--line);margin:22px auto;display:block;box-shadow:0 20px 46px rgba(139,127,212,.2)}
+.affirm{background:linear-gradient(135deg,#fffaf0,#fdf2f6);border:1.5px dashed #ecd9a8;border-radius:28px;padding:28px 24px;text-align:center;font-family:var(--fell);font-style:italic;font-size:24px;color:#6b5320;margin:34px auto;line-height:1.5}
+.affirm small{font-family:var(--sans);font-style:normal;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#a49db5}
 .faq{margin-top:16px}
-.faq details{background:rgba(255,255,255,.035);border:1px solid var(--line);border-radius:16px;padding:15px 20px;margin:12px 0}
-.faq summary{cursor:pointer;font-weight:600;color:#fff;list-style:none}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:22px;padding:16px 22px;margin:12px 0;box-shadow:0 8px 22px rgba(139,127,212,.08)}
+.faq summary{cursor:pointer;font-weight:600;color:var(--ink);list-style:none}
 .faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"+";float:right;color:var(--red2);font-size:22px;line-height:1}
+.faq summary::after{content:"+";float:right;color:var(--gold2);font-size:22px;line-height:1}
 .faq details[open] summary::after{content:"–"}
 .faq details p{margin:10px 0 4px;color:var(--muted)}
 .related{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px;margin:16px 0 10px}
-.related a{background:rgba(198,47,59,.13);border:1px solid var(--line);color:var(--cream);border-radius:999px;padding:11px 20px;font-weight:600;font-size:14px;text-align:center;transition:.25s}
-.related a:hover{border-color:rgba(255,85,96,.65);box-shadow:0 0 18px rgba(198,47,59,.42);transform:translateY(-2px);color:#fff}
+.related a{background:#fff;border:1px solid var(--line);color:var(--ink);border-radius:999px;padding:12px 20px;font-weight:600;font-size:14px;text-align:center;transition:.25s;box-shadow:0 8px 20px rgba(139,127,212,.1)}
+.related a:hover{border-color:#ecd9a8;box-shadow:0 14px 30px rgba(201,151,63,.24);transform:translateY(-2px);color:var(--ink)}
 .hubnav{display:flex;flex-wrap:wrap;gap:10px;margin:20px auto 10px;justify-content:center}
-.hubnav a{background:rgba(198,47,59,.13);border:1px solid var(--line);color:var(--cream);border-radius:999px;padding:10px 22px;font-weight:600;font-size:14px;transition:.25s}
-.hubnav a:hover{border-color:rgba(255,85,96,.65);box-shadow:0 0 18px rgba(198,47,59,.42);transform:translateY(-2px);color:#fff}
-footer{position:relative;z-index:2;max-width:1060px;margin:0 auto;text-align:center;color:#9d97ad;font-size:13.5px;padding:10px 20px 48px;line-height:1.7}
+.hubnav a{background:#fff;border:1px solid var(--line);color:var(--ink);border-radius:999px;padding:11px 22px;font-weight:600;font-size:14px;transition:.25s;box-shadow:0 8px 20px rgba(139,127,212,.1)}
+.hubnav a:hover{border-color:#ecd9a8;transform:translateY(-2px);color:var(--ink)}
+footer{position:relative;z-index:2;max-width:1060px;margin:0 auto;text-align:center;color:#8a849c;font-size:13.5px;padding:10px 20px 48px;line-height:1.7}
 footer a{margin:0 10px;color:var(--gold2);font-weight:600}
 .reveal{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s ease}
 .reveal.in{opacity:1;transform:none}
-@keyframes glowPulse{0%,100%{opacity:.5}50%{opacity:.95}}
-@keyframes shimmer{0%,100%{opacity:.3}50%{opacity:1}}
+@keyframes glowPulse{0%,100%{opacity:.45}50%{opacity:.9}}
+@keyframes shimmer{0%,100%{opacity:.35}50%{opacity:1}}
 .win{animation:shimmer 3.4s ease-in-out infinite}
 .moonGlow{animation:glowPulse 6s ease-in-out infinite}
-@media(max-width:640px){body{padding:0 10px;font-size:16px}nav{display:none}main.wrap{padding:36px 20px 26px;border-radius:24px}.scene{width:calc(100% + 40px);margin:22px -20px 0}.daily .scene{width:calc(100% + 40px);margin:18px -20px -26px}.grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr))}.ringwrap{width:220px;height:220px}.core{inset:62px;font-size:32px}.moon{width:70px;height:70px}.daily .n{width:158px;height:158px;font-size:44px}.bat{font-size:17px}}
+@media(max-width:640px){body{padding:0 10px;font-size:16px}nav{display:none}header{justify-content:center}main.wrap{padding:36px 20px 26px;border-radius:28px}.scene{width:calc(100% + 40px);margin:22px -20px 0}.daily .scene{width:calc(100% + 40px);margin:18px -20px -26px}.grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr))}.ringwrap{width:220px;height:220px}.core{inset:62px;font-size:32px}.moon{width:66px;height:66px}.daily .n{width:158px;height:158px;font-size:44px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}.sky{display:none}}
 </style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why do I see 1111 everywhere?", "acceptedAnswer": {"@type": "Answer", "text": "1111 is associated with awakening and alignment. Many people notice it during life transitions, when they are becoming more conscious of their choices and direction."}}, {"@type": "Question", "name": "Why do I keep seeing 1111?", "acceptedAnswer": {"@type": "Answer", "text": "You keep seeing 1111 because you are waking up to a new direction. It appears on clocks with uncanny timing, usually when you are thinking about your future."}}, {"@type": "Question", "name": "What should I do when I see 1111?", "acceptedAnswer": {"@type": "Answer", "text": "Make the wish specific, write the intention down, and act on it while the alignment lasts. Doors reward people who walk through."}}, {"@type": "Question", "name": "What does 1111 mean in the Bible?", "acceptedAnswer": {"@type": "Answer", "text": "In the Bible, one stands for unity: one God, one faith, one purpose. Readers connect repeated ones with single-minded focus and a call to put first things first. Read as an angel number, 1111 points to awakening, alignment and a wish taking form."}}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://shaubanalee.github.io/angel-number-guide/"}, {"@type": "ListItem", "position": 2, "name": "Four-Digit Angel Numbers", "item": "https://shaubanalee.github.io/angel-number-guide/four-digit-numbers.html"}, {"@type": "ListItem", "position": 3, "name": "1111 Angel Number Meaning", "item": "https://shaubanalee.github.io/angel-number-guide/1111-angel-number-meaning.html"}]}</script></head><body><header><a class="logo" href="index.html">Angel Number <span>Guide</span></a>
 <nav><a href="index.html">Home</a><a href="repeating-numbers.html">Repeating</a><a href="mirror-numbers.html">Mirror</a><a href="four-digit-numbers.html">Four-Digit</a><a href="about.html">About</a></nav></header>
@@ -124,34 +119,48 @@ footer a{margin:0 10px;color:var(--gold2);font-weight:600}
 <p class="crumb"><a href="index.html">Home</a> &rsaquo; <a href="four-digit-numbers.html">Four-Digit Angel Numbers</a> &rsaquo; 1111</p>
 <div class="numhero"><div class="bignum" aria-hidden="true">1111</div>
 <h1 class="page">1111 Angel Number Meaning</h1>
-<p class="theme">The Gateway — awakening, alignment and a wish taking form</p><svg class="scene" viewBox="0 0 1120 300" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A haunted house under a full moon on a spooky night">
-<defs><linearGradient id="hsky1111l" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#070a14"/><stop offset=".6" stop-color="#0d1122"/><stop offset="1" stop-color="#1a0f1e"/></linearGradient></defs>
+<p class="theme">The Gateway — awakening, alignment and a wish taking form</p><svg class="scene" viewBox="0 0 1120 300" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A beautiful house under a golden moon in soft morning light">
+<defs><linearGradient id="hsky1111l" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".55" stop-color="#fdf3e3"/><stop offset="1" stop-color="#f6e9f4"/></linearGradient></defs>
 <rect width="1120" height="300" fill="url(#hsky1111l)"/>
-<circle cx="60" cy="12" r="1.3" fill="#fff" opacity="0.40"/><circle cx="233" cy="59" r="2.0" fill="#fff" opacity="0.55"/><circle cx="406" cy="106" r="2.7" fill="#fff" opacity="0.70"/><circle cx="579" cy="33" r="1.3" fill="#fff" opacity="0.85"/><circle cx="752" cy="80" r="2.0" fill="#fff" opacity="0.40"/><circle cx="925" cy="7" r="2.7" fill="#fff" opacity="0.55"/><circle cx="1098" cy="54" r="1.3" fill="#fff" opacity="0.70"/><circle cx="151" cy="101" r="2.0" fill="#fff" opacity="0.85"/><circle cx="324" cy="28" r="2.7" fill="#fff" opacity="0.40"/><circle cx="497" cy="75" r="1.3" fill="#fff" opacity="0.55"/><circle cx="670" cy="2" r="2.0" fill="#fff" opacity="0.70"/><circle cx="843" cy="49" r="2.7" fill="#fff" opacity="0.85"/><circle cx="1016" cy="96" r="1.3" fill="#fff" opacity="0.40"/><circle cx="69" cy="23" r="2.0" fill="#fff" opacity="0.55"/><circle cx="242" cy="70" r="2.7" fill="#fff" opacity="0.70"/><circle cx="415" cy="117" r="1.3" fill="#fff" opacity="0.85"/><circle cx="588" cy="44" r="2.0" fill="#fff" opacity="0.40"/><circle cx="761" cy="91" r="2.7" fill="#fff" opacity="0.55"/><circle cx="934" cy="18" r="1.3" fill="#fff" opacity="0.70"/><circle cx="1107" cy="65" r="2.0" fill="#fff" opacity="0.85"/><circle cx="160" cy="112" r="2.7" fill="#fff" opacity="0.40"/><circle cx="333" cy="39" r="1.3" fill="#fff" opacity="0.55"/><circle cx="506" cy="86" r="2.0" fill="#fff" opacity="0.70"/><circle cx="679" cy="13" r="2.7" fill="#fff" opacity="0.85"/><circle cx="852" cy="60" r="1.3" fill="#fff" opacity="0.40"/><circle cx="1025" cy="107" r="2.0" fill="#fff" opacity="0.55"/><circle cx="78" cy="34" r="2.7" fill="#fff" opacity="0.70"/><circle cx="251" cy="81" r="1.3" fill="#fff" opacity="0.85"/><circle cx="424" cy="8" r="2.0" fill="#fff" opacity="0.40"/><circle cx="597" cy="55" r="2.7" fill="#fff" opacity="0.55"/>
-<circle class="moonGlow" cx="945" cy="54" r="52" fill="#f0e1b4" opacity=".26"/>
-<circle cx="945" cy="54" r="34" fill="#f6ead0" opacity=".95"/>
-<circle cx="957" cy="46" r="9" fill="#cbbd97" opacity=".55"/><circle cx="934" cy="66" r="7" fill="#cbbd97" opacity=".45"/>
+<circle cx="60" cy="12" r="1.6" fill="#c9973f" opacity="0.35"/><circle cx="233" cy="59" r="2.4000000000000004" fill="#c9973f" opacity="0.49"/><circle cx="406" cy="106" r="3.2" fill="#c9973f" opacity="0.63"/><circle cx="579" cy="33" r="1.6" fill="#c9973f" opacity="0.77"/><circle cx="752" cy="80" r="2.4000000000000004" fill="#c9973f" opacity="0.35"/><circle cx="925" cy="7" r="3.2" fill="#c9973f" opacity="0.49"/><circle cx="1098" cy="54" r="1.6" fill="#c9973f" opacity="0.63"/><circle cx="151" cy="101" r="2.4000000000000004" fill="#c9973f" opacity="0.77"/><circle cx="324" cy="28" r="3.2" fill="#c9973f" opacity="0.35"/><circle cx="497" cy="75" r="1.6" fill="#c9973f" opacity="0.49"/><circle cx="670" cy="2" r="2.4000000000000004" fill="#c9973f" opacity="0.63"/><circle cx="843" cy="49" r="3.2" fill="#c9973f" opacity="0.77"/><circle cx="1016" cy="96" r="1.6" fill="#c9973f" opacity="0.35"/><circle cx="69" cy="23" r="2.4000000000000004" fill="#c9973f" opacity="0.49"/><circle cx="242" cy="70" r="3.2" fill="#c9973f" opacity="0.63"/><circle cx="415" cy="117" r="1.6" fill="#c9973f" opacity="0.77"/><circle cx="588" cy="44" r="2.4000000000000004" fill="#c9973f" opacity="0.35"/><circle cx="761" cy="91" r="3.2" fill="#c9973f" opacity="0.49"/><circle cx="934" cy="18" r="1.6" fill="#c9973f" opacity="0.63"/><circle cx="1107" cy="65" r="2.4000000000000004" fill="#c9973f" opacity="0.77"/><circle cx="160" cy="112" r="3.2" fill="#c9973f" opacity="0.35"/><circle cx="333" cy="39" r="1.6" fill="#c9973f" opacity="0.49"/><circle cx="506" cy="86" r="2.4000000000000004" fill="#c9973f" opacity="0.63"/><circle cx="679" cy="13" r="3.2" fill="#c9973f" opacity="0.77"/><circle cx="852" cy="60" r="1.6" fill="#c9973f" opacity="0.35"/><circle cx="1025" cy="107" r="2.4000000000000004" fill="#c9973f" opacity="0.49"/><circle cx="78" cy="34" r="3.2" fill="#c9973f" opacity="0.63"/><circle cx="251" cy="81" r="1.6" fill="#c9973f" opacity="0.77"/><circle cx="424" cy="8" r="2.4000000000000004" fill="#c9973f" opacity="0.35"/><circle cx="597" cy="55" r="3.2" fill="#c9973f" opacity="0.49"/>
+<circle class="moonGlow" cx="945" cy="54" r="54" fill="#f7dc96" opacity=".5"/>
+<circle cx="945" cy="54" r="34" fill="#fdf3d9"/>
+<circle cx="957" cy="46" r="9" fill="#ecd9a8" opacity=".7"/><circle cx="934" cy="66" r="7" fill="#ecd9a8" opacity=".55"/>
 <g transform="translate(0,60)">
-<path d="M0 240 L150 185 L330 222 L520 155 L720 218 L920 168 L1120 222 L1120 240Z" fill="#0a0d1c"/>
-<path d="M0 240 L0 218 Q300 192 560 212 Q820 192 1120 218 L1120 240Z" fill="#05070f"/>
-<g fill="#02040a">
-<rect x="505" y="82" width="110" height="104"/>
-<rect x="540" y="48" width="40" height="52"/>
+<path d="M0 240 L150 185 L330 222 L520 155 L720 218 L920 168 L1120 222 L1120 240Z" fill="#e9e2f6"/>
+<path d="M0 240 L0 218 Q300 192 560 212 Q820 192 1120 218 L1120 240Z" fill="#ded2f2"/>
+<g fill="#c9b8e4">
+<rect x="505" y="82" width="110" height="104" rx="6"/>
+<rect x="540" y="48" width="40" height="52" rx="6"/>
 <path d="M495 84 L560 38 L625 84Z"/><path d="M533 50 L560 14 L587 50Z"/>
-<rect x="452" y="112" width="44" height="74"/><path d="M445 114 L474 76 L503 114Z"/>
-<rect x="624" y="112" width="44" height="74"/><path d="M617 114 L646 76 L675 114Z"/>
+<rect x="452" y="112" width="44" height="74" rx="6"/><path d="M445 114 L474 76 L503 114Z"/>
+<rect x="624" y="112" width="44" height="74" rx="6"/><path d="M617 114 L646 76 L675 114Z"/>
 <path d="M150 240 L158 142 L147 104 L162 136 L171 88 L177 138 L193 104 L180 146 L188 240Z"/>
 <path d="M930 240 L938 132 L926 92 L942 126 L952 76 L958 128 L975 94 L961 138 L970 240Z"/>
 </g>
-<rect class="win" style="animation-delay:-0.0s" x="540" y="96" width="8" height="12" fill="#ffd98a"/><rect class="win" style="animation-delay:-0.7s" x="572" y="96" width="8" height="12" fill="#ffd98a"/><rect class="win" style="animation-delay:-1.4s" x="540" y="132" width="8" height="12" fill="#ffd98a"/><rect class="win" style="animation-delay:-2.1s" x="572" y="132" width="8" height="12" fill="#ffd98a"/><rect class="win" style="animation-delay:-2.8s" x="472" y="124" width="8" height="12" fill="#ffd98a"/><rect class="win" style="animation-delay:-3.5s" x="636" y="124" width="8" height="12" fill="#ffd98a"/><rect class="win" style="animation-delay:-4.2s" x="556" y="66" width="8" height="12" fill="#ffd98a"/>
-<path d="M550 186 v-26 a10 10 0 0 1 20 0 v26Z" fill="#ffd98a"/>
-<g stroke="#02040a" stroke-width="5" fill="none"><path d="M300 240 q4-42-6-64 M294 192 q-22-14-34-34 M296 204 q20-18 26-40"/><path d="M800 240 q-4-44 6-68 M804 198 q24-12 36-34 M802 210 q-22-16-28-42"/></g>
-<ellipse cx="300" cy="228" rx="330" ry="20" fill="#bec6dc" opacity=".13"/>
-<ellipse cx="830" cy="236" rx="360" ry="18" fill="#bec6dc" opacity=".11"/>
+<rect class="win" style="animation-delay:-0.0s" x="540" y="96" width="8" height="12" rx="3" fill="#f2c14e"/><rect class="win" style="animation-delay:-0.7s" x="572" y="96" width="8" height="12" rx="3" fill="#f2c14e"/><rect class="win" style="animation-delay:-1.4s" x="540" y="132" width="8" height="12" rx="3" fill="#f2c14e"/><rect class="win" style="animation-delay:-2.1s" x="572" y="132" width="8" height="12" rx="3" fill="#f2c14e"/><rect class="win" style="animation-delay:-2.8s" x="472" y="124" width="8" height="12" rx="3" fill="#f2c14e"/><rect class="win" style="animation-delay:-3.5s" x="636" y="124" width="8" height="12" rx="3" fill="#f2c14e"/><rect class="win" style="animation-delay:-4.2s" x="556" y="66" width="8" height="12" rx="3" fill="#f2c14e"/>
+<path d="M550 186 v-26 a10 10 0 0 1 20 0 v26Z" fill="#f2c14e"/>
+<g stroke="#b7a6d9" stroke-width="5" fill="none" stroke-linecap="round"><path d="M300 240 q4-42-6-64 M294 192 q-22-14-34-34 M296 204 q20-18 26-40"/><path d="M800 240 q-4-44 6-68 M804 198 q24-12 36-34 M802 210 q-22-16-28-42"/></g>
+<ellipse cx="300" cy="228" rx="330" ry="20" fill="#ffffff" opacity=".65"/>
+<ellipse cx="830" cy="236" rx="360" ry="18" fill="#ffffff" opacity=".55"/>
 </g>
-<rect y="295" width="1120" height="5" fill="#ff8a5c" opacity=".5"/>
+<rect y="295" width="1120" height="5" fill="#e07a4f" opacity=".55"/>
 </svg></div>
-<img class="heroimg" src="images/1111-angel-number-meaning.svg" alt="1111 angel number meaning: The Gateway, awakening, alignment and a wish taking form" width="1200" height="630" loading="lazy">
+<div class="heroimg" role="img" aria-label="1111 angel number meaning: The Gateway, awakening, alignment and a wish taking form"><svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="1111 angel number meaning - The Gateway">
+<defs><linearGradient id="hsky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".55" stop-color="#fdf3e3"/><stop offset="1" stop-color="#f6e9f4"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#hsky)"/>
+<circle cx="60" cy="14" r="1.8" fill="#c9973f" opacity="0.35"/><circle cx="233" cy="61" r="2.8" fill="#c9973f" opacity="0.49"/><circle cx="406" cy="108" r="3.8" fill="#c9973f" opacity="0.63"/><circle cx="579" cy="155" r="1.8" fill="#c9973f" opacity="0.77"/><circle cx="752" cy="202" r="2.8" fill="#c9973f" opacity="0.35"/><circle cx="925" cy="249" r="3.8" fill="#c9973f" opacity="0.49"/><circle cx="1098" cy="296" r="1.8" fill="#c9973f" opacity="0.63"/><circle cx="71" cy="23" r="2.8" fill="#c9973f" opacity="0.77"/><circle cx="244" cy="70" r="3.8" fill="#c9973f" opacity="0.35"/><circle cx="417" cy="117" r="1.8" fill="#c9973f" opacity="0.49"/><circle cx="590" cy="164" r="2.8" fill="#c9973f" opacity="0.63"/><circle cx="763" cy="211" r="3.8" fill="#c9973f" opacity="0.77"/><circle cx="936" cy="258" r="1.8" fill="#c9973f" opacity="0.35"/><circle cx="1109" cy="305" r="2.8" fill="#c9973f" opacity="0.49"/><circle cx="82" cy="32" r="3.8" fill="#c9973f" opacity="0.63"/><circle cx="255" cy="79" r="1.8" fill="#c9973f" opacity="0.77"/><circle cx="428" cy="126" r="2.8" fill="#c9973f" opacity="0.35"/><circle cx="601" cy="173" r="3.8" fill="#c9973f" opacity="0.49"/><circle cx="774" cy="220" r="1.8" fill="#c9973f" opacity="0.63"/><circle cx="947" cy="267" r="2.8" fill="#c9973f" opacity="0.77"/><circle cx="1120" cy="314" r="3.8" fill="#c9973f" opacity="0.35"/><circle cx="93" cy="41" r="1.8" fill="#c9973f" opacity="0.49"/><circle cx="266" cy="88" r="2.8" fill="#c9973f" opacity="0.63"/><circle cx="439" cy="135" r="3.8" fill="#c9973f" opacity="0.77"/><circle cx="612" cy="182" r="1.8" fill="#c9973f" opacity="0.35"/><circle cx="785" cy="229" r="2.8" fill="#c9973f" opacity="0.49"/><circle cx="958" cy="276" r="3.8" fill="#c9973f" opacity="0.63"/><circle cx="1131" cy="3" r="1.8" fill="#c9973f" opacity="0.77"/><circle cx="104" cy="50" r="2.8" fill="#c9973f" opacity="0.35"/><circle cx="277" cy="97" r="3.8" fill="#c9973f" opacity="0.49"/><circle cx="450" cy="144" r="1.8" fill="#c9973f" opacity="0.63"/><circle cx="623" cy="191" r="2.8" fill="#c9973f" opacity="0.77"/><circle cx="796" cy="238" r="3.8" fill="#c9973f" opacity="0.35"/><circle cx="969" cy="285" r="1.8" fill="#c9973f" opacity="0.49"/><circle cx="1142" cy="12" r="2.8" fill="#c9973f" opacity="0.63"/><circle cx="115" cy="59" r="3.8" fill="#c9973f" opacity="0.77"/>
+<circle cx="1040" cy="104" r="72" fill="#f7dc96" opacity=".45"/>
+<circle cx="1040" cy="104" r="54" fill="#fdf3d9"/>
+<circle cx="1060" cy="90" r="14" fill="#ecd9a8" opacity=".7"/><circle cx="1022" cy="122" r="10" fill="#ecd9a8" opacity=".55"/>
+<path d="M0 630 L220 520 L470 572 L760 505 L1010 568 L1200 528 L1200 630Z" fill="#e6def8"/>
+<g fill="#c9b8e4"><rect x="525" y="392" width="150" height="148" rx="8"/><rect x="572" y="336" width="56" height="76" rx="8"/><path d="M512 394 L600 322 L688 394Z"/><path d="M562 338 L600 282 L638 338Z"/><rect x="452" y="436" width="60" height="104" rx="8"/><path d="M444 438 L482 384 L520 438Z"/><rect x="688" y="436" width="60" height="104" rx="8"/><path d="M680 438 L718 384 L756 438Z"/><path d="M170 630 L180 500 L166 452 L184 492 L196 428 L203 496 L222 452 L206 508 L216 630Z"/><path d="M970 630 L980 492 L966 440 L984 484 L996 416 L1003 488 L1022 444 L1006 502 L1016 630Z"/></g>
+<g fill="#f2c14e"><rect x="592" y="356" width="12" height="18" rx="4"/><rect x="556" y="420" width="12" height="18" rx="4"/><rect x="592" y="420" width="12" height="18" rx="4"/><rect x="628" y="420" width="12" height="18" rx="4"/><rect x="476" y="462" width="10" height="15" rx="3"/><rect x="712" y="462" width="10" height="15" rx="3"/><path d="M586 540 v-36 a14 14 0 0 1 28 0 v36Z"/></g>
+<ellipse cx="600" cy="586" rx="560" ry="30" fill="#ffffff" opacity=".65"/>
+<text x="600" y="252" text-anchor="middle" font-family="Georgia,serif" font-size="182" font-weight="bold" fill="#a97a24">1111</text>
+<text x="600" y="582" text-anchor="middle" font-family="Georgia,serif" font-size="46" fill="#23202b">The Gateway</text>
+<text x="600" y="618" text-anchor="middle" font-family="Georgia,serif" font-size="27" fill="#e56b8c">Angel Number Meaning</text>
+</svg></div>
 <div class="answer"><p>The 1111 angel number meaning is awakening, alignment and a wish taking form. The Gateway is its name in this guide: when 1111 keeps appearing, it is read as a nudge about awakening, alignment and a wish taking form, with specific messages for love, money, career and twin flames below.</p></div>
 <div class="toolbox"><p>Seeing a different number? Look it up:</p><form class="search small" onsubmit="return goNum('num','msg')"><input id="num" inputmode="numeric" placeholder="e.g. 222" aria-label="Angel number"><button type="submit">Reveal Meaning</button></form><p id="msg"></p></div>
 <p>1111 is the most famous angel number of all: four ones standing like a gateway. It is read as a moment of alignment where thoughts, timing and opportunity line up. People make a wish at 11:11 for a reason; the number feels like a door briefly open.</p>
@@ -166,32 +175,32 @@ footer a{margin:0 10px;color:var(--gold2);font-weight:600}
 <div class="faq"><details><summary>Why do I see 1111 everywhere?</summary><p>1111 is associated with awakening and alignment. Many people notice it during life transitions, when they are becoming more conscious of their choices and direction.</p></details><details><summary>Why do I keep seeing 1111?</summary><p>You keep seeing 1111 because you are waking up to a new direction. It appears on clocks with uncanny timing, usually when you are thinking about your future.</p></details><details><summary>What should I do when I see 1111?</summary><p>Make the wish specific, write the intention down, and act on it while the alignment lasts. Doors reward people who walk through.</p></details><details><summary>What does 1111 mean in the Bible?</summary><p>In the Bible, one stands for unity: one God, one faith, one purpose. Readers connect repeated ones with single-minded focus and a call to put first things first. Read as an angel number, 1111 points to awakening, alignment and a wish taking form.</p></details></div>
 <h2>Related Angel Numbers</h2>
 <p>1111 belongs to our <a href="four-digit-numbers.html">four-digit angel numbers hub</a>. Readers who looked up 1111 also read:</p>
-<div class="related"><a href="1234-angel-number-meaning.html">1234 angel number meaning — The Sequence</a><a href="8888-angel-number-meaning.html">8888 angel number meaning — The Overflow</a><a href="1010-angel-number-meaning.html">1010 angel number meaning — The Balanced Spark</a><a href="7777-angel-number-meaning.html">7777 angel number meaning — The Deep Knowing</a><a href="222-angel-number-meaning.html">222 angel number meaning — Balance and Trust</a><a href="444-angel-number-meaning.html">444 angel number meaning — The Foundation</a></div><svg class="scene" viewBox="0 0 1120 190" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A haunted house under a full moon on a spooky night">
-<defs><linearGradient id="hsky1111s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#070a14"/><stop offset=".6" stop-color="#0d1122"/><stop offset="1" stop-color="#1a0f1e"/></linearGradient></defs>
+<div class="related"><a href="1234-angel-number-meaning.html">1234 angel number meaning — The Sequence</a><a href="8888-angel-number-meaning.html">8888 angel number meaning — The Overflow</a><a href="1010-angel-number-meaning.html">1010 angel number meaning — The Balanced Spark</a><a href="7777-angel-number-meaning.html">7777 angel number meaning — The Deep Knowing</a><a href="222-angel-number-meaning.html">222 angel number meaning — Balance and Trust</a><a href="444-angel-number-meaning.html">444 angel number meaning — The Foundation</a></div><svg class="scene" viewBox="0 0 1120 190" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A beautiful house under a golden moon in soft morning light">
+<defs><linearGradient id="hsky1111s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".55" stop-color="#fdf3e3"/><stop offset="1" stop-color="#f6e9f4"/></linearGradient></defs>
 <rect width="1120" height="190" fill="url(#hsky1111s)"/>
-<circle cx="60" cy="12" r="1.3" fill="#fff" opacity="0.40"/><circle cx="233" cy="59" r="2.0" fill="#fff" opacity="0.55"/><circle cx="406" cy="106" r="2.7" fill="#fff" opacity="0.70"/><circle cx="579" cy="33" r="1.3" fill="#fff" opacity="0.85"/><circle cx="752" cy="80" r="2.0" fill="#fff" opacity="0.40"/><circle cx="925" cy="7" r="2.7" fill="#fff" opacity="0.55"/><circle cx="1098" cy="54" r="1.3" fill="#fff" opacity="0.70"/><circle cx="151" cy="101" r="2.0" fill="#fff" opacity="0.85"/><circle cx="324" cy="28" r="2.7" fill="#fff" opacity="0.40"/><circle cx="497" cy="75" r="1.3" fill="#fff" opacity="0.55"/><circle cx="670" cy="2" r="2.0" fill="#fff" opacity="0.70"/><circle cx="843" cy="49" r="2.7" fill="#fff" opacity="0.85"/><circle cx="1016" cy="96" r="1.3" fill="#fff" opacity="0.40"/><circle cx="69" cy="23" r="2.0" fill="#fff" opacity="0.55"/><circle cx="242" cy="70" r="2.7" fill="#fff" opacity="0.70"/><circle cx="415" cy="117" r="1.3" fill="#fff" opacity="0.85"/><circle cx="588" cy="44" r="2.0" fill="#fff" opacity="0.40"/><circle cx="761" cy="91" r="2.7" fill="#fff" opacity="0.55"/><circle cx="934" cy="18" r="1.3" fill="#fff" opacity="0.70"/><circle cx="1107" cy="65" r="2.0" fill="#fff" opacity="0.85"/><circle cx="160" cy="112" r="2.7" fill="#fff" opacity="0.40"/><circle cx="333" cy="39" r="1.3" fill="#fff" opacity="0.55"/><circle cx="506" cy="86" r="2.0" fill="#fff" opacity="0.70"/><circle cx="679" cy="13" r="2.7" fill="#fff" opacity="0.85"/><circle cx="852" cy="60" r="1.3" fill="#fff" opacity="0.40"/><circle cx="1025" cy="107" r="2.0" fill="#fff" opacity="0.55"/><circle cx="78" cy="34" r="2.7" fill="#fff" opacity="0.70"/><circle cx="251" cy="81" r="1.3" fill="#fff" opacity="0.85"/><circle cx="424" cy="8" r="2.0" fill="#fff" opacity="0.40"/><circle cx="597" cy="55" r="2.7" fill="#fff" opacity="0.55"/>
-<circle class="moonGlow" cx="945" cy="54" r="52" fill="#f0e1b4" opacity=".26"/>
-<circle cx="945" cy="54" r="34" fill="#f6ead0" opacity=".95"/>
-<circle cx="957" cy="46" r="9" fill="#cbbd97" opacity=".55"/><circle cx="934" cy="66" r="7" fill="#cbbd97" opacity=".45"/>
+<circle cx="60" cy="12" r="1.6" fill="#c9973f" opacity="0.35"/><circle cx="233" cy="59" r="2.4000000000000004" fill="#c9973f" opacity="0.49"/><circle cx="406" cy="106" r="3.2" fill="#c9973f" opacity="0.63"/><circle cx="579" cy="33" r="1.6" fill="#c9973f" opacity="0.77"/><circle cx="752" cy="80" r="2.4000000000000004" fill="#c9973f" opacity="0.35"/><circle cx="925" cy="7" r="3.2" fill="#c9973f" opacity="0.49"/><circle cx="1098" cy="54" r="1.6" fill="#c9973f" opacity="0.63"/><circle cx="151" cy="101" r="2.4000000000000004" fill="#c9973f" opacity="0.77"/><circle cx="324" cy="28" r="3.2" fill="#c9973f" opacity="0.35"/><circle cx="497" cy="75" r="1.6" fill="#c9973f" opacity="0.49"/><circle cx="670" cy="2" r="2.4000000000000004" fill="#c9973f" opacity="0.63"/><circle cx="843" cy="49" r="3.2" fill="#c9973f" opacity="0.77"/><circle cx="1016" cy="96" r="1.6" fill="#c9973f" opacity="0.35"/><circle cx="69" cy="23" r="2.4000000000000004" fill="#c9973f" opacity="0.49"/><circle cx="242" cy="70" r="3.2" fill="#c9973f" opacity="0.63"/><circle cx="415" cy="117" r="1.6" fill="#c9973f" opacity="0.77"/><circle cx="588" cy="44" r="2.4000000000000004" fill="#c9973f" opacity="0.35"/><circle cx="761" cy="91" r="3.2" fill="#c9973f" opacity="0.49"/><circle cx="934" cy="18" r="1.6" fill="#c9973f" opacity="0.63"/><circle cx="1107" cy="65" r="2.4000000000000004" fill="#c9973f" opacity="0.77"/><circle cx="160" cy="112" r="3.2" fill="#c9973f" opacity="0.35"/><circle cx="333" cy="39" r="1.6" fill="#c9973f" opacity="0.49"/><circle cx="506" cy="86" r="2.4000000000000004" fill="#c9973f" opacity="0.63"/><circle cx="679" cy="13" r="3.2" fill="#c9973f" opacity="0.77"/><circle cx="852" cy="60" r="1.6" fill="#c9973f" opacity="0.35"/><circle cx="1025" cy="107" r="2.4000000000000004" fill="#c9973f" opacity="0.49"/><circle cx="78" cy="34" r="3.2" fill="#c9973f" opacity="0.63"/><circle cx="251" cy="81" r="1.6" fill="#c9973f" opacity="0.77"/><circle cx="424" cy="8" r="2.4000000000000004" fill="#c9973f" opacity="0.35"/><circle cx="597" cy="55" r="3.2" fill="#c9973f" opacity="0.49"/>
+<circle class="moonGlow" cx="945" cy="54" r="54" fill="#f7dc96" opacity=".5"/>
+<circle cx="945" cy="54" r="34" fill="#fdf3d9"/>
+<circle cx="957" cy="46" r="9" fill="#ecd9a8" opacity=".7"/><circle cx="934" cy="66" r="7" fill="#ecd9a8" opacity=".55"/>
 <g transform="translate(0,-50)">
-<path d="M0 240 L150 185 L330 222 L520 155 L720 218 L920 168 L1120 222 L1120 240Z" fill="#0a0d1c"/>
-<path d="M0 240 L0 218 Q300 192 560 212 Q820 192 1120 218 L1120 240Z" fill="#05070f"/>
-<g fill="#02040a">
-<rect x="505" y="82" width="110" height="104"/>
-<rect x="540" y="48" width="40" height="52"/>
+<path d="M0 240 L150 185 L330 222 L520 155 L720 218 L920 168 L1120 222 L1120 240Z" fill="#e9e2f6"/>
+<path d="M0 240 L0 218 Q300 192 560 212 Q820 192 1120 218 L1120 240Z" fill="#ded2f2"/>
+<g fill="#c9b8e4">
+<rect x="505" y="82" width="110" height="104" rx="6"/>
+<rect x="540" y="48" width="40" height="52" rx="6"/>
 <path d="M495 84 L560 38 L625 84Z"/><path d="M533 50 L560 14 L587 50Z"/>
-<rect x="452" y="112" width="44" height="74"/><path d="M445 114 L474 76 L503 114Z"/>
-<rect x="624" y="112" width="44" height="74"/><path d="M617 114 L646 76 L675 114Z"/>
+<rect x="452" y="112" width="44" height="74" rx="6"/><path d="M445 114 L474 76 L503 114Z"/>
+<rect x="624" y="112" width="44" height="74" rx="6"/><path d="M617 114 L646 76 L675 114Z"/>
 <path d="M150 240 L158 142 L147 104 L162 136 L171 88 L177 138 L193 104 L180 146 L188 240Z"/>
 <path d="M930 240 L938 132 L926 92 L942 126 L952 76 L958 128 L975 94 L961 138 L970 240Z"/>
 </g>
-<rect class="win" style="animation-delay:-0.0s" x="540" y="96" width="8" height="12" fill="#ffd98a"/><rect class="win" style="animation-delay:-0.7s" x="572" y="96" width="8" height="12" fill="#ffd98a"/><rect class="win" style="animation-delay:-1.4s" x="540" y="132" width="8" height="12" fill="#ffd98a"/><rect class="win" style="animation-delay:-2.1s" x="572" y="132" width="8" height="12" fill="#ffd98a"/><rect class="win" style="animation-delay:-2.8s" x="472" y="124" width="8" height="12" fill="#ffd98a"/><rect class="win" style="animation-delay:-3.5s" x="636" y="124" width="8" height="12" fill="#ffd98a"/><rect class="win" style="animation-delay:-4.2s" x="556" y="66" width="8" height="12" fill="#ffd98a"/>
-<path d="M550 186 v-26 a10 10 0 0 1 20 0 v26Z" fill="#ffd98a"/>
-<g stroke="#02040a" stroke-width="5" fill="none"><path d="M300 240 q4-42-6-64 M294 192 q-22-14-34-34 M296 204 q20-18 26-40"/><path d="M800 240 q-4-44 6-68 M804 198 q24-12 36-34 M802 210 q-22-16-28-42"/></g>
-<ellipse cx="300" cy="228" rx="330" ry="20" fill="#bec6dc" opacity=".13"/>
-<ellipse cx="830" cy="236" rx="360" ry="18" fill="#bec6dc" opacity=".11"/>
+<rect class="win" style="animation-delay:-0.0s" x="540" y="96" width="8" height="12" rx="3" fill="#f2c14e"/><rect class="win" style="animation-delay:-0.7s" x="572" y="96" width="8" height="12" rx="3" fill="#f2c14e"/><rect class="win" style="animation-delay:-1.4s" x="540" y="132" width="8" height="12" rx="3" fill="#f2c14e"/><rect class="win" style="animation-delay:-2.1s" x="572" y="132" width="8" height="12" rx="3" fill="#f2c14e"/><rect class="win" style="animation-delay:-2.8s" x="472" y="124" width="8" height="12" rx="3" fill="#f2c14e"/><rect class="win" style="animation-delay:-3.5s" x="636" y="124" width="8" height="12" rx="3" fill="#f2c14e"/><rect class="win" style="animation-delay:-4.2s" x="556" y="66" width="8" height="12" rx="3" fill="#f2c14e"/>
+<path d="M550 186 v-26 a10 10 0 0 1 20 0 v26Z" fill="#f2c14e"/>
+<g stroke="#b7a6d9" stroke-width="5" fill="none" stroke-linecap="round"><path d="M300 240 q4-42-6-64 M294 192 q-22-14-34-34 M296 204 q20-18 26-40"/><path d="M800 240 q-4-44 6-68 M804 198 q24-12 36-34 M802 210 q-22-16-28-42"/></g>
+<ellipse cx="300" cy="228" rx="330" ry="20" fill="#ffffff" opacity=".65"/>
+<ellipse cx="830" cy="236" rx="360" ry="18" fill="#ffffff" opacity=".55"/>
 </g>
-<rect y="185" width="1120" height="5" fill="#ff8a5c" opacity=".5"/>
+<rect y="185" width="1120" height="5" fill="#e07a4f" opacity=".55"/>
 </svg>
 </main>
 <script>
@@ -228,19 +237,19 @@ if(ring){
   });
 }
 if(reduced)return;
-/* Spooky sky: moon, stars, bats, fog, lightning, haunted silhouette */
+/* Light sky: moon, sparkles, birds, soft fog, pale silhouette */
 var sky=document.createElement("div");sky.className="sky";sky.setAttribute("aria-hidden","true");
 var html='<div class="moon"></div><div class="flash"></div>'
  +'<div class="fog" style="bottom:4%"></div><div class="fog" style="bottom:12%;animation-duration:34s"></div>'
  +'<svg class="silhouette" viewBox="0 0 1440 360" preserveAspectRatio="none">'
- +'<path d="M0 250 L180 170 L340 235 L520 140 L700 225 L900 150 L1100 230 L1280 165 L1440 235 L1440 360 L0 360Z" fill="#0a0d1c"/>'
- +'<path d="M0 300 L240 245 L480 295 L760 240 L1040 298 L1260 252 L1440 292 L1440 360 L0 360Z" fill="#05070f"/>'
- +'<g fill="#02040a"><path d="M120 360 L128 250 L118 215 L132 245 L140 200 L146 248 L160 218 L148 255 L156 360Z"/>'
+ +'<path d="M0 250 L180 170 L340 235 L520 140 L700 225 L900 150 L1100 230 L1280 165 L1440 235 L1440 360 L0 360Z" fill="#e9e2f6"/>'
+ +'<path d="M0 300 L240 245 L480 295 L760 240 L1040 298 L1260 252 L1440 292 L1440 360 L0 360Z" fill="#ded2f2"/>'
+ +'<g fill="#cbbde6"><path d="M120 360 L128 250 L118 215 L132 245 L140 200 L146 248 L160 218 L148 255 L156 360Z"/>'
  +'<path d="M1240 360 L1248 238 L1236 200 L1252 232 L1262 188 L1268 235 L1284 205 L1270 245 L1278 360Z"/>'
  +'<rect x="1010" y="238" width="90" height="122"/><path d="M1000 240 L1055 195 L1110 240Z"/>'
  +'<rect x="1038" y="205" width="34" height="55"/><path d="M1032 207 L1055 178 L1078 207Z"/></g>'
- +'<g fill="#ffd98a" opacity=".92"><rect x="1046" y="262" width="9" height="13"/><rect x="1072" y="290" width="9" height="13"/><rect x="1024" y="300" width="9" height="13"/></g>'
- +'<g stroke="#02040a" stroke-width="5" fill="none"><path d="M300 360 q4-40-6-62 M294 310 q-22-14-34-34 M296 322 q20-18 26-40"/>'
+ +'<g fill="#f2c14e" opacity=".95"><rect x="1046" y="262" width="9" height="13"/><rect x="1072" y="290" width="9" height="13"/><rect x="1024" y="300" width="9" height="13"/></g>'
+ +'<g stroke="#b7a6d9" stroke-width="5" fill="none"><path d="M300 360 q4-40-6-62 M294 310 q-22-14-34-34 M296 322 q20-18 26-40"/>'
  +'<path d="M700 360 q-4-44 6-68 M704 318 q24-12 36-34 M702 330 q-22-16-28-42"/></g></svg>';
 sky.innerHTML=html;
 for(var i=0;i<110;i++){
@@ -256,7 +265,7 @@ for(var i=0;i<110;i++){
   b.style.top=top+"%";
   b.style.animationDuration=(26+i*8)+"s";
   b.style.animationDelay=(-i*9)+"s";
-  b.innerHTML="<span>🦇</span>";
+  b.innerHTML="<span>🕊</span>";
   sky.appendChild(b);
 });
 document.body.appendChild(sky);
