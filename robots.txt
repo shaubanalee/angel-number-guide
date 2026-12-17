@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://shaubanalee.github.io/angel-number-guide/sitemap.xml
